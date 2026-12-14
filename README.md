@@ -1,0 +1,1 @@
+This project is a collection of documentation for the homelab created by Andrew Piszek used to display experience and technologies learned while also practicing proper documentation practices as they are learned.
